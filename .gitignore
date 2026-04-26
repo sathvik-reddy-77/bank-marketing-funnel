@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.ipynb_checkpoints/
+data/bank.zip
+data/bank-additional.zip
+data/bank-additional/
+data/__MACOSX/
+*.pyc
+.DS_Store
